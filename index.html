@@ -394,6 +394,7 @@
       <a
         href="./sites/jeil-gwangju.html"
         class="site-card"
+        data-event="gwangju"
         aria-label="제일풍경채 광주 포에듀 관심 동·호수 사전상담 페이지로 이동"
       >
         <div class="site-content">
@@ -436,6 +437,7 @@
       <a
         href="./sites/lottecastle-guweol.html"
         class="site-card"
+        data-event="gwangju"
         aria-label="경기광주역 롯데캐슬 시그니처 2단지 관심고객 등록 페이지로 이동"
       >
         <div class="site-content">
@@ -588,6 +590,16 @@
         card.style.backgroundColor = shuffledColors[colorIndex];
       });
     });
+  </script>
+  <script>
+    // ?event=gwangju (또는 ?event=광주) 이면 광주 현장(제일풍경채, 롯데캐슬)만 노출
+    (function () {
+      var ev = (new URLSearchParams(location.search).get('event') || '').trim().toLowerCase();
+      if (ev !== 'gwangju' && ev !== '광주') return;
+      document.querySelectorAll('.site-list .site-card').forEach(function (card) {
+        if (card.getAttribute('data-event') !== 'gwangju') card.style.display = 'none';
+      });
+    })();
   </script>
 </body>
 </html>
