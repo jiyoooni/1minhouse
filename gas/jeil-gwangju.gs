@@ -117,6 +117,7 @@ function notify_(row) {
     const body = [
       "새로운 관심고객이 등록되었습니다.",
       "",
+      "현장: " + site,
       "성함: " + name,
       "연락처: " + phone,
       "방문날짜: " + [visitDate, visitTime].filter(String).join(" "),

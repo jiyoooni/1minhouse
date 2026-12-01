@@ -3,7 +3,7 @@
 
   // 향남역 그로브 스위첸 전용 구글시트 Apps Script 웹앱 주소
   const LOTTE_GAS_URL =
-    "https://script.google.com/macros/s/AKfycbwygf-15K_g6fEKI_akzv654DUjzTQqcRxZfAkfF-HW6NXwfXCkCXyhaCC0Vc-arsvFUw/exec";
+    "https://script.google.com/macros/s/AKfycbxS_FVJ2jzzIkRu9s2gcCFm-UikkZwB6SP58S6UaB5P2Dm_qKaO85KGzGTfied8Ze7pDQ/exec";
   const LOTTE_SITE_NAME = "향남역 그로브 스위첸";
   const PHONE_NUMBER = "1600-0109";
   const PC_BREAKPOINT = 981;
