@@ -16,6 +16,8 @@
 // 접수 내용을 저장할 구글시트 ID (시트 주소 /d/ 와 /edit 사이 값)
 const SPREADSHEET_ID = "1X7EwjeIB4gGQLxlktOOTuVqfdCVlBXPo5LtjPyzsRTg";
 const SHEET_NAME = "방문예약";
+// 다른 사이트에서 sheetName 으로 지정할 수 있는 탭 (목록에 없는 이름은 기본 탭에 저장)
+const ALLOWED_SHEETS = ["방문예약", "박태훈"];
 const HEADERS = [
   "접수일시",
   "현장명",
@@ -37,10 +39,11 @@ function getSpreadsheet_() {
   return SPREADSHEET_ID ? SpreadsheetApp.openById(SPREADSHEET_ID) : SpreadsheetApp.getActiveSpreadsheet();
 }
 
-function getSheet_() {
+function getSheet_(name) {
+  const sheetName = ALLOWED_SHEETS.indexOf(name) > -1 ? name : SHEET_NAME;
   const ss = getSpreadsheet_();
-  let sheet = ss.getSheetByName(SHEET_NAME);
-  if (!sheet) sheet = ss.insertSheet(SHEET_NAME);
+  let sheet = ss.getSheetByName(sheetName);
+  if (!sheet) sheet = ss.insertSheet(sheetName);
 
   if (sheet.getLastRow() === 0) {
     sheet.appendRow(HEADERS);
@@ -87,7 +90,7 @@ function doPost(e) {
       clean_(data.referrer, 300),
       clean_(data.landingUrl, 300),
     ];
-    getSheet_().appendRow(row);
+    getSheet_(data.sheetName).appendRow(row);
     notify_(row);
 
     return json_({ ok: true });
