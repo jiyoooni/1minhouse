@@ -739,3 +739,48 @@ input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--gold); }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   * { transition: none !important; }
 }
+
+/* 분양 조건과 상담 신청 */
+.lead-form[hidden], .visit-request[hidden] { display:none; }
+.price-line { display:flex; align-items:center; gap:18px; margin-top:22px; font-size:20px; }
+.price-line strong { font-size:32px; color:#ffe3af; }
+.price-line span { padding-left:18px; border-left:1px solid #ffffff73; line-height:1.1; }
+.price-detail { font-size:17px; }
+.hero-actions { margin-top:25px; }
+.hero-cta--primary, .quick-form .submit-btn, .conversion-bottom-bar .conversion-bottom-lead { background:#e4c38c; color:#102438; }
+ .lead-form .visit-request:not([hidden]) {
+  display:flex; align-items:center; gap:8px; font-size:14px; font-weight:400; margin:0; min-height:28px; cursor:pointer;
+}
+.lead-form .visit-request input { width:16px; height:16px; accent-color:#b8925a; }
+.quick-form .quick-event { display:inline-block; margin-top:12px; padding:0; color:#f0d7af; font-size:14px; background:none; border:0; }
+.quick-form .quick-event:hover { text-decoration:underline; }
+.questions { background:var(--bg); }
+.questions .section-inner { max-width:900px; }
+.questions h2, #giftInfo h2 { font-family:var(--serif); margin:6px 0 24px; }
+.questions details { border-top:1px solid #ccc7bd; }
+.questions summary { cursor:pointer; padding:18px 0; font-weight:600; }
+.questions details p { padding:0 0 20px; color:#475562; }
+#giftInfo { margin:auto; width:min(92vw,420px); max-height:85svh; padding:32px 24px 24px; background:#faf6ed; color:#10382f; border:0; border-radius:6px; font-size:14px; }
+#giftInfo::backdrop { background:#061625ad; }
+body:has(#giftInfo[open]) { overflow:hidden; }
+#giftInfo .gift-close { position:absolute; right:6px; top:6px; width:44px; height:44px; font-size:28px; }
+#giftInfo h2 { margin-bottom:6px; }
+#giftInfo div { border-top:1px solid #d1c4aa; margin-top:18px; padding-top:14px; }
+#giftInfo b { font-size:21px; }
+#giftInfo small { display:block; margin:18px 0; color:#56645e; }
+#giftInfo a { display:block; text-align:center; padding:14px; background:#10382f; color:white; font-size:16px; font-weight:600; }
+@media(max-width:760px) {
+  .price-line { font-size:16px; gap:12px; margin-top:16px; }
+  .price-line span { padding-left:12px; }
+  .price-line strong { font-size:25px; }
+  .price-detail { font-size:14px; }
+  .hero-sub { font-size:13px; }
+  .quick-form input[type="tel"], .quick-form input[type="text"], .lead-form-card input[type="tel"], .lead-form-card input[type="text"] { font-size:16px; }
+  .hero-cta { padding:0 6px; font-size:14px; }
+  .questions summary { font-size:15px; }
+}
+.hero-cta--primary:hover, .quick-form .submit-btn:hover { background:#f0d7af; }
+.hero-overlay::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(5,18,34,.32),transparent 85%); }
+.quick-form input::placeholder { color:#d0dae2; }
+.quick-form .btn-view-terms, .quick-form .agree { color:#e1e7ec; }
+.quick-event-text i { color:#715126; }

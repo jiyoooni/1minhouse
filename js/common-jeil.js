@@ -131,6 +131,7 @@
 
     document.addEventListener("click", function (event) {
       const link = event.target.closest('a[href^="#"]');
+      if (event.defaultPrevented) return;
       if (!link) return;
 
       const id = link.getAttribute("href");
@@ -392,13 +393,24 @@
 
   // "동·호수 상담 신청" 버튼: 문의 유형 선택 후 빠른 상담 폼 성함 칸으로 이동
   function initInquiryPicker() {
+    const gift = document.getElementById("giftInfo");
+    const trigger = document.querySelector(".quick-event");
+    if (gift && trigger && gift.showModal) {
+      trigger.addEventListener("click", function (e) {
+        e.preventDefault();
+        gift.showModal();
+      });
+      gift.querySelector("button").onclick = () => gift.close();
+      gift.querySelector("a").onclick = () => gift.close();
+    }
     document.querySelectorAll("[data-pick-inquiry]").forEach(function (btn) {
       btn.addEventListener("click", function (event) {
-        const form = document.getElementById("quickLeadForm");
+        const form = document.querySelector(".lead-form:not([hidden])");
         if (!form || form.hidden) return;
         event.preventDefault();
         const radio = form.querySelector('input[name="inquiryType"][value="' + btn.dataset.pickInquiry + '"]');
         if (radio && !radio.checked) {
+          radio.closest("label").hidden = false;
           radio.checked = true;
           radio.dispatchEvent(new Event("change", { bubbles: true }));
         }

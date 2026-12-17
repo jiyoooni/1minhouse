@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet"/>
-  <link href="../css/jeil-gwangju.css?v=20261128a" rel="stylesheet"/>
+  <link href="../css/jeil-gwangju.css?v=20261218e" rel="stylesheet"/>
   <script src="../js/analytics.js"></script>
   <!-- NAVER SCRIPT START-->
   <script type="text/javascript" src="https://wcs.naver.net/wcslog.js"></script>
@@ -179,9 +179,11 @@ src="https://www.facebook.com/tr?id=1172439795182491&ev=PageView&noscript=1"
     <div class="hero-inner">
      <p class="hero-kicker">JEIL POONGKYUNGCHAE</p>
      <h1>성남은 더 가깝게<br/><span>생활은 더 넓게</span></h1>
-     <p class="hero-sub">약 6천 세대 신흥 주거타운의 중심<br/><b>제일풍경채 광주 포에듀</b></p>
+     <p class="hero-sub">제일풍경채 광주 포에듀 · 전용 84㎡ · 총 572세대</p>
+     <div class="price-line"><strong>6억원대</strong><span>1차 계약금 <b>500만원</b></span></div>
+     <p class="price-detail">계약금 5% · 중도금 60% 무이자</p>
      <div class="hero-actions">
-      <a class="hero-cta hero-cta--primary" data-track="hero_lead" href="#consult">선착순 분양 안내<span aria-hidden="true">→</span></a>
+      <a class="hero-cta hero-cta--primary" data-track="hero_lead" href="#consult">분양가·잔여세대 확인<span aria-hidden="true">→</span></a>
       <a class="hero-cta hero-cta--secondary" data-track="hero_call" href="tel:1600-0640">전화 문의<span aria-hidden="true">1600-0640</span></a>
      </div>
     </div>
@@ -225,33 +227,32 @@ src="https://www.facebook.com/tr?id=1172439795182491&ev=PageView&noscript=1"
    </section>
 
    <!-- ===== 간편 신청 (계약조건 아래) ===== -->
-   <section class="quick-form" id="consult" aria-label="선착순 분양 소식 신청">
+   <section class="quick-form" id="consult" aria-label="분양 상담 신청">
     <div class="section-inner quick-form-inner reveal">
      <div class="quick-form-copy">
-      <p class="section-eyebrow">FIRST NOTICE</p>
-      <h2>선착순 분양 소식 <br/>미리 받아보세요</h2>
-      <p>로얄 동·호수, <br/>분양 조건을 안내해 드립니다.</p>
+      <p class="section-eyebrow">CONSULTATION</p>
+      <h2>분양가·잔여세대 안내</h2>
+      <p>성함과 연락처를 남기시면 담당자가 안내해 드립니다.</p>
       <a class="quick-event" data-track="quick_event_link" href="#specialEvent">
-       <span class="quick-event-tag">방문 고객 혜택</span>
-       <span class="quick-event-text">모델하우스 방문 시 백화점 상품권 증정 <i>(선착순 50명)</i></span>
-       <small>※ 자세한 내용은 아래 이벤트 안내를 확인해 주세요.</small>
+       <span>첫 방문 고객 상품권 혜택 보기 →</span>
       </a>
      </div>
      <div class="quick-form-card">
       <form class="lead-form" data-position="상단폼" id="quickLeadForm" novalidate="">
        <div class="quick-fields">
         <div class="form-group"><label class="sr-only" for="quickName">성함</label><input autocomplete="name" class="lead-name" id="quickName" placeholder="성함" required="" type="text"/></div>
-        <div class="form-group"><label class="sr-only" for="quickPhone">연락처</label><input autocomplete="tel" class="lead-phone" id="quickPhone" inputmode="tel" maxlength="13" placeholder="연락처 (010-1234-5678)" required="" type="tel"/></div>
+        <div class="form-group"><label class="sr-only" for="quickPhone">연락처</label><input autocomplete="tel" class="lead-phone" id="quickPhone" inputmode="tel" maxlength="13" placeholder="휴대전화번호" required="" type="tel"/></div>
        </div>
+       <label class="visit-request" hidden><input type="checkbox" name="inquiryType" value="모델하우스 방문" data-submit-label="방문 일정 상담 신청"/> 모델하우스 방문 상담</label>
        <input aria-hidden="true" autocomplete="off" class="hp-field" name="website" tabindex="-1" type="text"/>
-       <div class="privacy-section"><label class="agree"><input class="privacy-agree" type="checkbox"/> 개인정보 수집 및 이용 동의 <span class="required-star">*</span></label><button class="btn-view-terms" type="button">약관보기</button></div>
-       <button class="lead-submit submit-btn" type="submit">선착순 분양 안내받기</button>
+       <div class="privacy-section"><label class="agree"><input class="privacy-agree" type="checkbox"/> 개인정보 수집·이용 및 제공 동의 <span class="required-star">*</span></label><button class="btn-view-terms" type="button">약관보기</button></div>
+       <button class="lead-submit submit-btn" type="submit">분양가·잔여세대 안내받기</button>
        <!-- <p class="form-note">등록만으로 계약이나 방문예약이 진행되지 않습니다.</p> -->
       </form>
       <div aria-live="polite" class="lead-success" hidden="" id="quickLeadSuccess">
        <span class="lead-success-icon" aria-hidden="true">✓</span>
-       <strong>신청이 접수되었습니다.</strong>
-       <p>선착순 분양 일정과 공급 동·호수가 확정되는 대로 입력하신 연락처로 안내해 드립니다.</p>
+       <strong>상담 신청을 전송했습니다.</strong>
+       <p>담당자가 신청 내용을 확인한 후 연락드립니다.</p>
        <a data-track="success_call" href="tel:1600-0640">지금 전화로 문의하기</a>
       </div>
      </div>
@@ -407,7 +408,7 @@ src="https://www.facebook.com/tr?id=1172439795182491&ev=PageView&noscript=1"
       <div class="special-register-event__inner">
        <div class="special-register-event__title">
         <span class="special-register-event__eyebrow">SPECIAL EVENT</span>
-        <h2>본 페이지 * <br/>방문·계약 특별 혜택</h2>
+        <h2>방문·계약 특별 혜택</h2>
        </div>
        <div class="special-register-event__benefits">
         <div class="special-register-event__item">
@@ -423,7 +424,7 @@ src="https://www.facebook.com/tr?id=1172439795182491&ev=PageView&noscript=1"
         </div>
        </div>
        <div class="special-register-event__action">
-        <a class="special-register-event__button" data-track="event_lead" href="#preapply"><br/>관심고객등록</a>
+        <a class="special-register-event__button" data-track="event_lead" data-pick-inquiry="모델하우스 방문" href="#consult">방문 일정 상담 신청</a>
        </div>
       </div>
       <details class="special-register-event__notice">
@@ -482,11 +483,18 @@ src="https://www.facebook.com/tr?id=1172439795182491&ev=PageView&noscript=1"
    </section>
 
    <!-- ===== PRE-REGISTRATION ===== -->
+   <section class="section questions"><div class="section-inner">
+    <p class="section-eyebrow">FAQ</p>
+    <h2>자주 묻는 질문</h2>
+    <details><summary>1차 계약금 500만원이 계약금 전액인가요?</summary><p>총 계약금은 분양가의 5%이며, 500만원은 그중 계약 시 먼저 납부하는 금액입니다. 세대별 납부 금액과 일정은 상담 시 확인해 주세요.</p></details>
+    <details><summary>84㎡A와 84㎡B의 분양가는 같은가요?</summary><p>분양가는 타입과 동·호수에 따라 달라질 수 있습니다. 상담 신청 후 담당자에게 원하는 타입의 가격을 문의해 주세요.</p></details>
+    <details><summary>모델하우스 방문은 어떻게 신청하나요?</summary><p>방문 혜택 안내에서 ‘방문 일정 상담 신청’을 누르고 성함과 연락처를 남겨 주세요. 담당자와 일정을 조율한 후 예약이 확정됩니다.</p></details>
+   </div></section>
    <section class="section section-preapply" id="preapply">
     <div class="section-inner preapply-grid">
      <div class="preapply-copy reveal">
       <p class="section-eyebrow">PRE-REGISTRATION</p>
-      <h2>제일풍경채 광주 포에듀<br/>선착순 분양 안내</h2>
+      <h2>분양 상담 및<br/>모델하우스 방문 신청</h2>
       <ul class="preapply-benefits">
        <li>선착순 분양 일정 안내</li>
        <li>관심 동·호수 및 공급 정보 안내</li>
@@ -504,6 +512,7 @@ src="https://www.facebook.com/tr?id=1172439795182491&ev=PageView&noscript=1"
         <label for="lottePhone">연락처 <span class="required-star">*</span></label>
         <input autocomplete="tel" class="lead-phone" id="lottePhone" inputmode="tel" maxlength="13" placeholder="010-1234-5678" required="" type="tel"/>
        </div>
+       <label class="visit-request" hidden><input type="checkbox" name="inquiryType" value="모델하우스 방문" data-submit-label="방문 일정 상담 신청"/> 모델하우스 방문 상담</label>
        <input aria-hidden="true" autocomplete="off" class="hp-field" name="website" tabindex="-1" type="text"/>
        <div class="privacy-section">
         <div class="check-item-row">
@@ -511,24 +520,34 @@ src="https://www.facebook.com/tr?id=1172439795182491&ev=PageView&noscript=1"
          <button class="btn-view-terms" type="button">약관보기</button>
         </div>
        </div>
-       <button class="lead-submit submit-btn" type="submit">분양정보 안내받기</button>
+       <button class="lead-submit submit-btn" type="submit">분양가·잔여세대 안내받기</button>
        <!-- <p class="form-note">등록만으로 계약이나 방문예약이 진행되지 않습니다.</p> -->
       </form>
       <div aria-live="polite" class="lead-success" hidden="" id="lotteLeadSuccess">
        <span class="lead-success-icon" aria-hidden="true">✓</span>
-       <strong>신청이 접수되었습니다.</strong>
-       <p>선착순 분양 일정과 공급 동·호수가 확정되는 대로 입력하신 연락처로 안내해 드립니다.</p>
+       <strong>상담 신청을 전송했습니다.</strong>
+       <p>담당자가 신청 내용을 확인한 후 연락드립니다.</p>
        <a data-track="success_call" href="tel:1600-0640">지금 전화로 문의하기</a>
       </div>
      </div>
     </div>
    </section>
   </main>
+  <dialog id="giftInfo" aria-labelledby="giftTitle">
+   <button type="button" aria-label="닫기" class="gift-close">×</button>
+   <p class="section-eyebrow">SPECIAL EVENT</p>
+   <h2 id="giftTitle">방문·계약 특별 혜택</h2>
+   <p>이 페이지에서 처음 등록한 신규 고객 대상</p>
+   <div><b>백화점 상품권</b><br/>모델하우스 첫 방문 시 선착순 50명</div>
+   <div><b>순금 한 돈</b><br/>계약 완료 고객 중 1명 추첨</div>
+   <small>기존·중복 등록은 제외되며 상품권은 조기 소진될 수 있습니다. 지급 일정과 방법은 개별 안내합니다.</small>
+   <a href="#consult" data-track="gift_visit" data-pick-inquiry="모델하우스 방문">방문 일정 상담 신청 →</a>
+  </dialog>
 
   <!-- 모바일 하단 고정 버튼 -->
   <div aria-label="빠른 상담 메뉴" class="conversion-bottom-bar" id="conversionBottomBar">
    <a class="conversion-bottom-call" data-track="sticky_call" href="tel:1600-0640">전화 문의</a>
-   <a class="conversion-bottom-lead" data-track="sticky_lead" href="#consult">선착순 분양 안내받기</a>
+   <a class="conversion-bottom-lead" data-track="sticky_lead" href="#consult">분양가·잔여세대 확인</a>
   </div>
 
   <!-- PC 전화상담 대체 모달: 모바일은 tel: 링크로 바로 연결 -->
@@ -577,14 +596,14 @@ src="https://www.facebook.com/tr?id=1172439795182491&ev=PageView&noscript=1"
     <div class="modal-body">
      <h4>1. 개인정보 수집·이용</h4>
      <p><strong>수집·이용 주체</strong> : 퍼스트파인드 (문의 : 1600-0640)</p>
-     <p><strong>수집 항목</strong> : [필수] 성함, 연락처(휴대전화번호) / [자동 수집] 접속 URL, 유입 경로(UTM·리퍼러), 접속 일시, 기기·브라우저 정보</p>
+     <p><strong>수집 항목</strong> : [필수] 성함, 연락처(휴대전화번호) / [선택] 방문 상담 여부 / [자동 수집] 접속 URL, 유입 경로(UTM·리퍼러), 접속 일시, 기기·브라우저 정보</p>
      <p><strong>수집 방법</strong> : 홈페이지 관심고객 등록 양식 입력</p>
      <p><strong>수집 및 이용 목적</strong> : 분양 정보 안내(문자 발송 포함), 관심고객 등록 및 상담 접수, 사전등록 이벤트 대상 여부 확인 및 경품 지급 안내, 고객 문의 응대, 광고·유입 성과 분석</p>
      <p><strong>보유 및 이용 기간</strong> : 수집 목적 달성 시 또는 이용자의 삭제 요청 시까지 보유하며, 목적 달성 후 지체 없이 파기합니다(전자적 파일은 복구할 수 없는 방법으로 삭제). 단, 이벤트 경품 지급 및 관련 분쟁 처리에 필요한 경우와 관계 법령에 따라 보존이 필요한 경우에는 해당 기간 동안 보관합니다.</p>
      <h4>2. 개인정보 제3자 제공</h4>
      <p><strong>제공받는 자</strong> : 분양 대행사 및 협력 분양 상담사</p>
      <p><strong>제공 목적</strong> : 분양 상담, 관심고객 등록 확인, 맞춤형 분양 정보 제공, 이벤트 대상 확인 및 고객 문의 응대</p>
-     <p><strong>제공 항목</strong> : 성함, 연락처</p>
+     <p><strong>제공 항목</strong> : 성함, 연락처 및 선택 입력한 상담·방문 정보</p>
      <p><strong>보유 및 이용 기간</strong> : 제공 목적 달성 시 또는 이용자의 삭제 요청 시까지</p>
      <h4>3. 분양 정보 안내 문자 발송</h4>
      <p>선착순 분양 일정·공급 동·호수·분양가·계약 조건 등 분양 관련 정보를 입력하신 연락처로 문자 발송합니다. 본 동의에는 위 안내 문자 수신이 포함됩니다. 수신을 원하지 않으실 경우 문자 내 안내 또는 대표번호(1600-0640)로 요청하시면 즉시 중단합니다.</p>
@@ -597,6 +616,6 @@ src="https://www.facebook.com/tr?id=1172439795182491&ev=PageView&noscript=1"
    </div>
   </div>
 
-  <script src="../js/common-jeil.js?v=20261128a"></script>
+  <script src="../js/common-jeil.js?v=20261218e"></script>
  </body>
 </html>
